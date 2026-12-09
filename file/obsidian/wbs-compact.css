@@ -1,0 +1,24 @@
+/* Kanban Action Planner - Compact WBS */
+
+/* 只保留進度欄位 */
+.kap-root .kap-wbs-meta > :not(.kap-wbs-progressbtn) {
+    display: none !important;
+}
+
+/* 讓任務名稱佔據剩餘空間 */
+.kap-root .kap-wbs-title {
+    flex: 1 1 auto !important;
+    min-width: 0;
+}
+
+/* 固定進度欄位寬度 */
+.kap-root .kap-wbs-progressbtn {
+    width: 120px !important;
+    flex-shrink: 0 !important;
+}
+
+/* 允許長標題換行 */
+.kap-root .kap-wbs-title {
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+}
