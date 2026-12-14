@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- =========================== -->
+
+    <title>AppSheet</title>
+    <link rel="icon" type="image/png" href="icon.png" />
+
+    <script>
+        let url = "https://www.appsheet.com/start/d9ff8890-66c5-4fe8-8c4a-00efd360ea96?platform=desktop#vss=H4sIAAAAAAAAA52OMQ_CIBSE_8vNTI6sxsEYHdS4iAOWR0JsoSm0tSH8d8FqXNXx3bvv7iIGQ-MhyOoGfo6fa0MTOKLAcWpJgAssnQ2dqwWYwE42s6hd1wgkpAt7s4E8ePwe5f-3MhhFNhhtqCs5hcr8i8nvQmSh-JEYmj7Ia03PkcW_d-PcuEBK-a9d1XtSpzznxxl-bVf3Vlq1dSpHa1l7Sg8hk9uMXQEAAA==&row=2&view=form&appName=NoteStarter-1274676"
+        window.onload = function () {
+            checkLocalStorage(url)
+        }
+
+        function handleClick() {
+            localStorage.setItem("visited-" + url, "yes"); // 3 years
+            window.location.href = url;
+        }
+    </script>
+
+    <!-- =========================== -->
+
+    <script type="text/javascript" src="https://l.pulipuli.info/app/script.js"></script>
+    <link rel="stylesheet" href="https://l.pulipuli.info/app/style.css" />
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <a id="link" href="#" style="display:none;" onclick="handleClick()">Go</a>
+</body>
+</html>
