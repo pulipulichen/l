@@ -6,10 +6,15 @@
 } */
 
 /* 保留進度、日期及截止日期欄位 */
+/*
 .kap-root .kap-wbs-meta > :not(.kap-wbs-progressbtn, [class*="date"], [class*="due"]) {
     display: none !important;
 }
+*/
 
+.kap-root .kap-wbs-meta > :not(.kap-wbs-progressbtn, [class*="date"]) {
+    display: none !important;
+}
 
 /* 讓任務名稱佔據剩餘空間 */
 .kap-root .kap-wbs-title {
